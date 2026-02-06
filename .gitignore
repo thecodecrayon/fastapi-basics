@@ -21,6 +21,9 @@ venv
 docs.zip
 archive.zip
 
+# folders
+fastapi-basics
+
 # vim temporary files
 *~
 .*.sw?
